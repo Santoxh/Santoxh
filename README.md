@@ -29,7 +29,7 @@ A trading journal and analytics app for prop-firm traders. Designed and built by
 - **Model evaluation:** tested a free local model on known-answer questions and chart images, and kept it out of trade analysis because accuracy was too low.
 - **Challenge simulator:** runs a prop-firm challenge 5,000 times to estimate the chance of passing.
 
-### 🧠 [Quiz Helper AI](https://github.com/Santoxh/kahoot-elite-ai)
+### 🧠 [Quiz Helper AI](https://github.com/Santoxh/quiz-helper-ai)
 **Chrome Extension (Manifest V3) | Hugging Face | Groq | OpenRouter | IndexedDB**
 
 A practice tool that answers quiz questions from your own study notes and shows the notes behind each answer.
