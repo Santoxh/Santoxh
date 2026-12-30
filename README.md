@@ -70,8 +70,3 @@ A practice tool that answers quiz questions from your own study notes and shows 
 <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-## 📊 GitHub Activity
-
-<p>
-<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Santoxh&theme=github-dark-blue&hide_border=true" />
-</p>
