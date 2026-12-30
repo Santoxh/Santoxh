@@ -4,7 +4,7 @@
 
 Final-year Computer Engineering student in Pune (graduating 2027). I take AI products from an idea to live users: RAG pipelines, tool-calling agents and the product around them.
 
-- 🚀 Co-built and launched **[Freedom](https://freedomhq.app)**, a trading journal for prop-firm traders
+- 🚀 Built and launched **[Freedom](https://freedomhq.app)**, a trading journal for prop-firm traders
 - 🤖 Working with **RAG, LLM APIs, AI agents and model evaluation**
 - 📚 Currently learning **vector databases, LangChain and DSA**
 - 🎯 Looking for an **AI Engineer or Associate Product Manager internship**
@@ -22,7 +22,7 @@ Final-year Computer Engineering student in Pune (graduating 2027). I take AI pro
 ### 📈 [Freedom](https://github.com/Santoxh/freedom)
 **Node.js | SQLite | Supabase | Cloudflare Pages | Claude API | Ollama | ONNX**
 
-A trading journal and analytics app for prop-firm traders, launched with a friend in December 2026.
+A trading journal and analytics app for prop-firm traders. Designed and built by me, launched in December 2026.
 
 - **Ask your journal:** answers plain-language questions using BM25 search over trade notes, and only from retrieved facts.
 - **AI coach:** a tool-calling agent that searches trades, views screenshots and looks up patterns, with step and spend limits.
